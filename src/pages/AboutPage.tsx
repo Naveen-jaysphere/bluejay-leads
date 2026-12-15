@@ -30,7 +30,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onContactClick }) => {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-[#0052FF] text-xs font-semibold mb-6">
             <Scale className="w-3.5 h-3.5" />
-            <span>About Blue Jay Leads • Operated by Jaysphere LLC</span>
+            <span>About Blue Jay Leads</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-[#0A1938] max-w-4xl mx-auto leading-tight">
