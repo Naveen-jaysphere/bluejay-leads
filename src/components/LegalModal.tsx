@@ -44,7 +44,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
             </div>
             <div>
               <h2 className="text-lg font-bold text-[#0A1938]">
-                Blue Jay Leads (Jaysphere LLC) Regulatory Portal
+                Blue Jay Leads Regulatory Portal
               </h2>
               <p className="text-xs text-slate-500 font-medium">
                 Official Regulatory Disclosures, TCPA Compliance & Privacy Protections
@@ -122,17 +122,17 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                   Effective Date: January 1, 2026 • Last Updated: September 2026
                 </span>
                 <h3 className="text-xl sm:text-2xl font-black text-[#0A1938] mt-1">
-                  Blue Jay Leads (Jaysphere LLC) — Comprehensive Privacy Policy
+                  Blue Jay Leads — Comprehensive Privacy Policy
                 </h3>
                 <p className="text-xs text-slate-500 mt-1">
-                  Governing all interactions, digital domains, and lead routing technologies operated by Jaysphere LLC d/b/a Blue Jay Leads.
+                  Governing all interactions, digital domains, and lead routing technologies operated by Blue Jay Leads.
                 </p>
               </div>
 
               <div>
                 <h4 className="font-bold text-slate-900 text-sm mb-1.5">1. Overview and Scope</h4>
                 <p>
-                  Jaysphere LLC d/b/a Blue Jay Leads ("Company", "we", "us", or "our") is committed to safeguarding consumer privacy and maintaining complete transparency regarding the collection, handling, and distribution of personal and commercial business information. This Privacy Policy applies to all websites, web applications, inquiry forms, and communication mechanisms operated by Jaysphere LLC.
+                  Blue Jay Leads ("Company", "we", "us", or "our") is committed to safeguarding consumer privacy and maintaining complete transparency regarding the collection, handling, and distribution of personal and commercial business information. This Privacy Policy applies to all websites, web applications, inquiry forms, and communication mechanisms operated by Blue Jay Leads.
                 </p>
               </div>
 
@@ -150,14 +150,14 @@ export const LegalModal: React.FC<LegalModalProps> = ({
               <div>
                 <h4 className="font-bold text-slate-900 text-sm mb-1.5">3. Purpose and Legal Basis for Processing</h4>
                 <p>
-                  Jaysphere LLC processes collected data under the following legitimate business purposes: (a) fulfilling requested business-to-business introductions and service quotes; (b) verifying compliance with Telephone Consumer Protection Act (TCPA) and FTC regulations; (c) routing qualified inquiries on a 1-to-1 exclusive basis to selected verified service providers; and (d) preventing fraudulent or unauthorized submissions.
+                  Blue Jay Leads processes collected data under the following legitimate business purposes: (a) fulfilling requested business-to-business introductions and service quotes; (b) verifying compliance with Telephone Consumer Protection Act (TCPA) and FTC regulations; (c) routing qualified inquiries on a 1-to-1 exclusive basis to selected verified service providers; and (d) preventing fraudulent or unauthorized submissions.
                 </p>
               </div>
 
               <div>
                 <h4 className="font-bold text-slate-900 text-sm mb-1.5">4. 1-to-1 Exclusive Distribution & No Unauthorized Reselling</h4>
                 <p>
-                  Jaysphere LLC strictly adheres to the principle of 1-to-1 opportunity distribution. When a prospective client submits an inquiry requesting contact, that opportunity is delivered solely to the single agreed-upon commercial provider. We do not sell, rent, or broadcast contact details to open bidding networks or multiple competing providers.
+                  Blue Jay Leads strictly adheres to the principle of 1-to-1 opportunity distribution. When a prospective client submits an inquiry requesting contact, that opportunity is delivered solely to the single agreed-upon commercial provider. We do not sell, rent, or broadcast contact details to open bidding networks or multiple competing providers.
                 </p>
               </div>
 
@@ -175,14 +175,14 @@ export const LegalModal: React.FC<LegalModalProps> = ({
               <div>
                 <h4 className="font-bold text-slate-900 text-sm mb-1.5">6. Security and Retention</h4>
                 <p>
-                  Jaysphere LLC employs bank-grade 256-bit TLS encryption in transit and AES-256 encryption at rest. Audit logs and consent tokens are retained in tamper-evident storage for a minimum statutory period of five (5) years to substantiate regulatory telemarketing compliance.
+                  Blue Jay Leads employs bank-grade 256-bit TLS encryption in transit and AES-256 encryption at rest. Audit logs and consent tokens are retained in tamper-evident storage for a minimum statutory period of five (5) years to substantiate regulatory telemarketing compliance.
                 </p>
               </div>
 
               <div className="pt-4 border-t border-slate-100 bg-blue-50/50 p-4 rounded-xl">
                 <h4 className="font-bold text-[#0A1938] text-xs uppercase tracking-wider mb-1">Privacy Contact Officer</h4>
                 <p className="text-xs text-slate-600">
-                  Jaysphere LLC • Attn: Privacy Compliance Department<br />
+                  Blue Jay Leads • Attn: Privacy Compliance Department<br />
                   Email: <a href="mailto:Naveen@bluejayleads.io" className="text-[#0052FF] underline">Naveen@bluejayleads.io</a> • Phone: (800) 419-7928
                 </p>
               </div>
@@ -197,24 +197,24 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                   Effective Date: January 1, 2026 • Commercial Terms
                 </span>
                 <h3 className="text-xl sm:text-2xl font-black text-[#0A1938] mt-1">
-                  Jaysphere LLC — Terms of Commercial Service
+                  Blue Jay Leads — Terms of Commercial Service
                 </h3>
                 <p className="text-xs text-slate-500 mt-1">
-                  Standard operating agreement for partners, purchasers, and clients utilizing Jaysphere LLC lead delivery.
+                  Standard operating agreement for partners, purchasers, and clients utilizing Blue Jay Leads lead delivery.
                 </p>
               </div>
 
               <div>
                 <h4 className="font-bold text-slate-900 text-sm mb-1.5">1. Acceptance of Terms</h4>
                 <p>
-                  By accessing the services, submitting an inquiry, or executing an Insertion Order with Jaysphere LLC ("Company"), the client entity ("Client") agrees to be bound unconditionally by these Terms of Service. These terms apply exclusively to commercial business entities.
+                  By accessing the services, submitting an inquiry, or executing an Insertion Order with Blue Jay Leads ("Company"), the client entity ("Client") agrees to be bound unconditionally by these Terms of Service. These terms apply exclusively to commercial business entities.
                 </p>
               </div>
 
               <div>
                 <h4 className="font-bold text-slate-900 text-sm mb-1.5">2. Performance-Based Model & Billing</h4>
                 <p>
-                  Jaysphere LLC operates on a transparent pay-per-qualified-opportunity standard. Client pays strictly for opportunities meeting the mutually agreed Ideal Customer Profile (ICP) and geographic parameters established prior to campaign deployment. Jaysphere LLC does not assess ongoing retainer management fees unless explicitly contracted under a custom enterprise scope.
+                  Blue Jay Leads operates on a transparent pay-per-qualified-opportunity standard. Client pays strictly for opportunities meeting the mutually agreed Ideal Customer Profile (ICP) and geographic parameters established prior to campaign deployment. Blue Jay Leads does not assess ongoing retainer management fees unless explicitly contracted under a custom enterprise scope.
                 </p>
               </div>
 
@@ -228,14 +228,14 @@ export const LegalModal: React.FC<LegalModalProps> = ({
               <div>
                 <h4 className="font-bold text-slate-900 text-sm mb-1.5">4. Purchaser Compliance & Telemarketing Obligations</h4>
                 <p>
-                  Client represents and warrants that upon receiving consumer or business lead information from Jaysphere LLC, Client will conduct all outreach in strict compliance with the Telephone Consumer Protection Act (TCPA), the FTC Telemarketing Sales Rule, state calling hour limits, and internal Do-Not-Call (DNC) policies. Client agrees to immediately cease contact upon any consumer request to opt-out.
+                  Client represents and warrants that upon receiving consumer or business lead information from Blue Jay Leads, Client will conduct all outreach in strict compliance with the Telephone Consumer Protection Act (TCPA), the FTC Telemarketing Sales Rule, state calling hour limits, and internal Do-Not-Call (DNC) policies. Client agrees to immediately cease contact upon any consumer request to opt-out.
                 </p>
               </div>
 
               <div>
                 <h4 className="font-bold text-slate-900 text-sm mb-1.5">5. Independent Contractor & Disclaimer</h4>
                 <p>
-                  Jaysphere LLC is a performance marketing and lead generation technology provider. Jaysphere LLC is not a licensed attorney, law firm, insurance broker, or investment advisor. Jaysphere LLC does not guarantee closing ratios, revenue outcomes, or legal outcomes resulting from delivered opportunities.
+                  Blue Jay Leads is a performance marketing and lead generation technology provider. Blue Jay Leads is not a licensed attorney, law firm, insurance broker, or investment advisor. Blue Jay Leads does not guarantee closing ratios, revenue outcomes, or legal outcomes resulting from delivered opportunities.
                 </p>
               </div>
 
@@ -249,7 +249,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
               <div className="pt-4 border-t border-slate-100 bg-blue-50/50 p-4 rounded-xl">
                 <h4 className="font-bold text-[#0A1938] text-xs uppercase tracking-wider mb-1">Corporate Counsel</h4>
                 <p className="text-xs text-slate-600">
-                  Jaysphere LLC • Legal Department<br />
+                  Blue Jay Leads • Legal Department<br />
                   Email: <a href="mailto:Naveen@bluejayleads.io" className="text-[#0052FF] underline">Naveen@bluejayleads.io</a>
                 </p>
               </div>
@@ -267,14 +267,14 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                   TCPA, FCC & Telemarketing Regulatory Framework
                 </h3>
                 <p className="text-xs text-slate-500 mt-1">
-                  How Jaysphere LLC engineers absolute compliance into every inquiry, phone transfer, and digital lead.
+                  How Blue Jay Leads engineers absolute compliance into every inquiry, phone transfer, and digital lead.
                 </p>
               </div>
 
               <div className="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200/80 flex items-start gap-3">
                 <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
                 <div className="text-xs sm:text-sm text-emerald-900">
-                  <strong>Zero Regulatory Liability for Our Partners:</strong> Every lead routed by Jaysphere LLC includes a cryptographic certificate of express written consent verifying that the consumer explicitly consented to receive communications from your named entity.
+                  <strong>Zero Regulatory Liability for Our Partners:</strong> Every lead routed by Blue Jay Leads includes a cryptographic certificate of express written consent verifying that the consumer explicitly consented to receive communications from your named entity.
                 </div>
               </div>
 
@@ -288,7 +288,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
               <div>
                 <h4 className="font-bold text-slate-900 text-sm mb-1.5">2. Full Compliance with FCC 2024/2025 1:1 Consent Rules</h4>
                 <p>
-                  Jaysphere LLC has re-architected all intake mechanisms to comply strictly with the Federal Communications Commission's (FCC) Second Report and Order requiring **1-to-1 seller consent**. We do not use partner lists or bundle hundreds of marketing partners under a single click. Each consumer selects or is explicitly matched to a single, identified provider.
+                  Blue Jay Leads has re-architected all intake mechanisms to comply strictly with the Federal Communications Commission's (FCC) Second Report and Order requiring **1-to-1 seller consent**. We do not use partner lists or bundle hundreds of marketing partners under a single click. Each consumer selects or is explicitly matched to a single, identified provider.
                 </p>
               </div>
 
@@ -347,7 +347,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                     Opt-Out Request Confirmed
                   </h4>
                   <p className="text-xs text-emerald-800 max-w-md mx-auto">
-                    Your information has been entered onto Jaysphere LLC's master suppression registry. Your records will be suppressed from all commercial routing and communications within 24 hours.
+                    Your information has been entered onto Blue Jay Leads' master suppression registry. Your records will be suppressed from all commercial routing and communications within 24 hours.
                   </p>
                   <p className="text-[11px] font-mono text-emerald-700">
                     Confirmation Code: SUPP-{Math.random().toString(36).substring(2, 9).toUpperCase()}
@@ -369,7 +369,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                   <div className="flex items-start gap-2.5 text-xs text-slate-600 mb-2">
                     <AlertCircle className="w-4 h-4 text-[#0052FF] shrink-0 mt-0.5" />
                     <span>
-                      Please provide the specific contact details you wish to add to Jaysphere LLC's permanent suppression database.
+                      Please provide the specific contact details you wish to add to Blue Jay Leads' permanent suppression database.
                     </span>
                   </div>
 
@@ -439,7 +439,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
         <div className="px-6 py-4 border-t border-slate-100 bg-[#F8FAFD] flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 shrink-0">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-emerald-500" />
-            <span className="font-medium text-slate-700">Jaysphere LLC Active Compliance Verification</span>
+            <span className="font-medium text-slate-700">Blue Jay Leads Active Compliance Verification</span>
           </div>
           <button
             onClick={onClose}
