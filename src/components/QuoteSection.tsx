@@ -245,7 +245,7 @@ export const QuoteSection: React.FC<QuoteSectionProps> = ({ preselectedPlan }) =
                         className="mt-0.5 rounded border-slate-300 text-[#0052FF] focus:ring-[#0052FF] cursor-pointer"
                       />
                       <span className="text-slate-700">
-                        <strong>TCPA Prior Express Written Consent:</strong> By clicking "Contact Us", I provide my express written consent authorizing <strong>Blue Jay Leads (operated by Jaysphere LLC)</strong> and its designated specialists to contact me at the phone number and email provided above via phone calls, SMS/text messages, and automated systems regarding legal client acquisition inventory and service quotes. Consent is not a condition of purchasing services. Message and data rates may apply. Reply STOP to cancel at any time. I agree to the{' '}
+                        <strong>TCPA Prior Express Written Consent:</strong> By clicking "Contact Us", I provide my express written consent authorizing <strong>Blue Jay Leads</strong> and its designated specialists to contact me at the phone number and email provided above via phone calls, SMS/text messages, and automated systems regarding legal client acquisition inventory and service quotes. Consent is not a condition of purchasing services. Message and data rates may apply. Reply STOP to cancel at any time. I agree to the{' '}
                         <button
                           type="button"
                           onClick={() => openLegalModal('privacy')}
