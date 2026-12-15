@@ -32,7 +32,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <Logo size="md" variant="dark" showTagline />
               <div className="text-[11px] text-blue-400 font-mono tracking-wider uppercase mt-2 flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-blue-400" />
-                <span>Legal Intake Operations • Jaysphere LLC</span>
+                <span>Legal Intake Operations</span>
               </div>
             </div>
             <p className="text-xs text-slate-400 max-w-md leading-relaxed">
@@ -106,13 +106,13 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         {/* Legal & Regulatory Compliance Disclaimer */}
         <div className="py-6 border-b border-white/10 text-[11px] text-slate-400 leading-relaxed space-y-2">
           <p>
-            <strong className="text-slate-300">Regulatory & Bar Advertising Disclosure:</strong> Blue Jay Leads is an intake technology and client acquisition service operated by Jaysphere LLC. Jaysphere LLC is a performance-based marketing provider, not a law firm, lawyer referral service, or legal aid society, and does not provide legal representation or legal advice. Inquiries are captured and routed in strict compliance with state bar advertising regulations, the Telephone Consumer Protection Act (47 U.S.C. § 227), FCC 1:1 Prior Express Written Consent orders, FTC Telemarketing Sales Rules, and applicable state privacy standards. All inquiries are distributed 100% exclusively to a single firm and are never shared or resold.
+            <strong className="text-slate-300">Regulatory & Bar Advertising Disclosure:</strong> Blue Jay Leads is an intake technology and client acquisition service. Blue Jay Leads is a performance-based marketing provider, not a law firm, lawyer referral service, or legal aid society, and does not provide legal representation or legal advice. Inquiries are captured and routed in strict compliance with state bar advertising regulations, the Telephone Consumer Protection Act (47 U.S.C. § 227), FCC 1:1 Prior Express Written Consent orders, FTC Telemarketing Sales Rules, and applicable state privacy standards. All inquiries are distributed 100% exclusively to a single firm and are never shared or resold.
           </p>
         </div>
 
         {/* Bottom bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
-          <p>© {new Date().getFullYear()} Jaysphere LLC d/b/a Blue Jay Leads. All rights reserved. Exclusively serving verified US law firms.</p>
+          <p>© {new Date().getFullYear()} Blue Jay Leads. All rights reserved. Exclusively serving verified US law firms.</p>
           <div className="flex flex-wrap items-center gap-6">
             <button
               onClick={() => openLegal('privacy')}
