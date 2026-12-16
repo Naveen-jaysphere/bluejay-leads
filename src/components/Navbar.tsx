@@ -10,9 +10,7 @@ import {
   ShieldAlert, 
   HeartPulse, 
   Scale, 
-  Users, 
-  Gavel, 
-  CreditCard 
+  Users 
 } from 'lucide-react';
 import { Logo } from './Logo';
 
@@ -89,18 +87,6 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
       name: 'SSDI & Disability Leads',
       desc: 'Social security appeals, work credits',
       icon: HeartPulse
-    },
-    {
-      slug: 'criminal-defense-leads',
-      name: 'Criminal Defense & DUI Leads',
-      desc: 'Arrests, pending arraignments, private pay',
-      icon: Gavel
-    },
-    {
-      slug: 'bankruptcy-leads',
-      name: 'Bankruptcy Leads',
-      desc: 'Chapter 7 & 13, $10k+ unsecured debt',
-      icon: CreditCard
     }
   ];
 
