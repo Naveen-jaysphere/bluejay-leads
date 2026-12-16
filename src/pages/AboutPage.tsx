@@ -54,13 +54,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onContactClick }) => {
               </h2>
               <div className="space-y-4 text-slate-600 leading-relaxed text-sm sm:text-base">
                 <p>
-                  Most litigation chairs and managing partners have experienced the same frustrating dilemma: committing $5,000–$25,000+ per month in upfront agency retainers while bearing 100% of the financial risk on volatile legal pay-per-click costs that yield unscreened callers.
+                  Most firms pay agencies $5,000–$25,000+ a month in retainers and still carry all the ad-spend risk, often for unscreened callers.
                 </p>
                 <p>
-                  At Blue Jay Leads, we invert this equation entirely. We fund 100% of the media acquisition, deploy our own proprietary legal intent funnels, and operate rigorous multi-point intake qualification desks. Your firm only pays when an authentic, unrepresented claimant meets your exact criteria.
+                  We flip that. We pay for all the advertising and screen every claimant. You only pay for unrepresented claimants who meet your criteria.
                 </p>
                 <p>
-                  By aligning our revenue directly with deliverable, retainable cases, we build multi-year institutional partnerships rather than short-lived agency retainer churn.
+                  We only make money when we deliver cases you can sign, so we're built for long-term partnerships, not monthly retainers.
                 </p>
               </div>
 
