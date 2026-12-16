@@ -11,25 +11,6 @@ export interface VerticalDetail {
   qualificationChecklist: { title: string; desc: string }[];
   negativeDisqualifiers: string[];
   intakeFields: string[];
-  samplePayload: {
-    leadId: string;
-    timestamp: string;
-    claimant: {
-      name: string;
-      city: string;
-      state: string;
-      phone: string;
-      email: string;
-    };
-    incidentDetails: Record<string, string>;
-    compliance: {
-      jornayaLeadId: string;
-      trustedFormCertUrl: string;
-      consentText: string;
-      optInTimestamp: string;
-      ipAddress: string;
-    };
-  };
   deliveryChannels: string[];
   targetAudience: string;
   faqList: { q: string; a: string }[];
@@ -91,34 +72,6 @@ export const VERTICAL_DETAILS: VerticalDetail[] = [
       "Current Treating Physician or Clinic",
       "Verified Mobile Number (SMS OTP Authenticated)"
     ],
-    samplePayload: {
-      leadId: "BJ-WC-90412",
-      timestamp: "2026-09-21T18:14:02Z",
-      claimant: {
-        name: "Marcus D. Vance",
-        city: "Columbus",
-        state: "OH",
-        phone: "(614) 555-0184",
-        email: "m.vance.workinjury@gmail.com"
-      },
-      incidentDetails: {
-        "Employer / Workplace": "Midwest Distribution Logistics LLC",
-        "Accident Date": "August 14, 2026 (Within SOL)",
-        "Injury Type": "Lumbar disc herniation & rotator cuff tear from loading dock equipment failure",
-        "Reported to Supervisor": "Yes, written accident report filed same day",
-        "Medical Treatment": "ER evaluation at OhioHealth + 6 physical therapy sessions, orthopedic referral pending",
-        "Claim Status": "Employer insurer delaying MRI authorization and dispute over TTD indemnity benefits",
-        "Missed Work": "Off work 4 weeks per doctor's orders",
-        "Existing Attorney": "No (Confirmed 100% Unrepresented)"
-      },
-      compliance: {
-        jornayaLeadId: "5F9B8A41-782C-4A33-87D2-16BC24A9E880",
-        trustedFormCertUrl: "https://cert.trustedform.com/0a941f3d8bc6110f763e028b",
-        consentText: "Prior express written consent granted under TCPA (47 U.S.C. § 227) and FCC 1:1 mandate to be contacted by retained law firm partner.",
-        optInTimestamp: "2026-09-21 18:13:58 UTC",
-        ipAddress: "74.125.182.44"
-      }
-    },
     deliveryChannels: [
       "Lead Docket Webhook & Field Mapping",
       "Filevine API / Intake Direct",
@@ -197,34 +150,6 @@ export const VERTICAL_DETAILS: VerticalDetail[] = [
       "Whether Severance Was Offered or Signed",
       "EEOC / State Department of Fair Employment Filing Status"
     ],
-    samplePayload: {
-      leadId: "BJ-EMP-88204",
-      timestamp: "2026-09-21T17:42:19Z",
-      claimant: {
-        name: "Elena Rostova",
-        city: "Dallas",
-        state: "TX",
-        phone: "(214) 555-0193",
-        email: "e.rostova.plaintiff@gmail.com"
-      },
-      incidentDetails: {
-        "Employer Name": "Apex Financial Systems Corp (500+ employees)",
-        "Job Title / Pay": "Senior Financial Analyst ($95,000/yr salary)",
-        "Employment Duration": "4 years (April 2022 - August 2026)",
-        "Adverse Action": "Terminated 12 days after filing formal HR complaint regarding sex discrimination and pregnancy leave request",
-        "Documentary Evidence": "Written Slack messages, positive annual performance reviews, formal HR ticket receipt",
-        "Severance Status": "Offered 4 weeks severance; claimant refused to sign and retained all files",
-        "EEOC Status": "Not yet filed; seeking counsel to draft charge of discrimination",
-        "Representation": "Unrepresented (Confirmed)"
-      },
-      compliance: {
-        jornayaLeadId: "8A4C2E91-44B1-4E60-BF03-9971D1244C3A",
-        trustedFormCertUrl: "https://cert.trustedform.com/7d23a101b54a88bc3e1201aa",
-        consentText: "Express consent recorded under FCC 1:1 guidelines authorizing referral to licensed employment litigation counsel.",
-        optInTimestamp: "2026-09-21 17:42:15 UTC",
-        ipAddress: "108.177.12.82"
-      }
-    },
     deliveryChannels: [
       "Real-time CRM Webhook (Lead Docket, Filevine, Litify)",
       "Direct Legal Email Notification with Full Intake Brief",
@@ -297,34 +222,6 @@ export const VERTICAL_DETAILS: VerticalDetail[] = [
       "Whether Repair Orders/Invoices Are Available",
       "VIN (Vehicle Identification Number if available)"
     ],
-    samplePayload: {
-      leadId: "BJ-LEM-71049",
-      timestamp: "2026-09-21T16:29:45Z",
-      claimant: {
-        name: "Brandon K. Lee",
-        city: "Los Angeles",
-        state: "CA",
-        phone: "(310) 555-0147",
-        email: "b.lee.consumerauto@gmail.com"
-      },
-      incidentDetails: {
-        "Vehicle Details": "2024 Hyundai Ioniq 5 (Mileage: 18,400)",
-        "Purchase Type": "Leased new from authorized dealership",
-        "Primary Defect": "ICCU electrical power loss while driving on freeway, sudden propulsion shutdown",
-        "Dealership Repair Visits": "4 separate dealership repair visits at Glendale Hyundai",
-        "Total Days in Shop": "42 cumulative calendar days out of service",
-        "Repair Orders": "Claimant has all 4 printed repair orders with open/close dates",
-        "Manufacturer Communication": "Hyundai corporate opened case number but refused voluntary buyback",
-        "Representation": "Unrepresented (Looking for Lemon Law attorney)"
-      },
-      compliance: {
-        jornayaLeadId: "9C1F82B3-7740-410E-AA89-22E409511F1D",
-        trustedFormCertUrl: "https://cert.trustedform.com/4a88bc3101aa7d23a101b54a",
-        consentText: "Prior express written consent granted under Song-Beverly / Magnuson-Moss consumer warranty referral guidelines.",
-        optInTimestamp: "2026-09-21 16:29:40 UTC",
-        ipAddress: "172.56.32.18"
-      }
-    },
     deliveryChannels: [
       "Direct Legal CRM Integration (Filevine, Lead Docket, Clio)",
       "Instant SMS + Email Notification to Lemon Law Intake Coordinator",
@@ -397,34 +294,6 @@ export const VERTICAL_DETAILS: VerticalDetail[] = [
       "At-Fault Driver Insurance Carrier (if known)",
       "Damage Condition of Claimant's Vehicle"
     ],
-    samplePayload: {
-      leadId: "BJ-MVA-60119",
-      timestamp: "2026-09-21T19:08:11Z",
-      claimant: {
-        name: "Samantha Rodriguez",
-        city: "Phoenix",
-        state: "AZ",
-        phone: "(602) 555-0162",
-        email: "s.rodriguez.azinjury@gmail.com"
-      },
-      incidentDetails: {
-        "Accident Date": "September 12, 2026 (9 days ago)",
-        "Collision Type": "Rear-ended at red light by commercial delivery van",
-        "Fault Status": "Other driver cited for failure to control speed / following too closely",
-        "Police Report": "Filed by Phoenix Police Department (Report #26-091882)",
-        "Medical Treatment": "Transported by EMS to Banner University Medical Center; treated for concussion and cervical spine strain",
-        "Follow-up Care": "Referred to orthopedist; active physical therapy scheduled",
-        "Insurance Info": "At-fault commercial insurer contacted claimant offering quick $2,500 release; claimant rejected offer",
-        "Representation": "Unrepresented (Confirmed seeking personal injury counsel)"
-      },
-      compliance: {
-        jornayaLeadId: "4D81E290-99AC-48D3-8C21-77218B104F5E",
-        trustedFormCertUrl: "https://cert.trustedform.com/8c2177218b104f5e4d81e290",
-        consentText: "Prior express written consent granted under TCPA (47 U.S.C. § 227) to be contacted by retained law firm partner.",
-        optInTimestamp: "2026-09-21 19:08:05 UTC",
-        ipAddress: "68.204.14.99"
-      }
-    },
     deliveryChannels: [
       "Instant Lead Docket Webhook Integration",
       "Filevine Case Ingestion API",
@@ -493,33 +362,6 @@ export const VERTICAL_DETAILS: VerticalDetail[] = [
       "Injuries Sustained (Fractures, Torn Ligaments, Lacerations, TBI)",
       "Witness Names & Photo/Video Evidence Availability"
     ],
-    samplePayload: {
-      leadId: "BJ-PI-55102",
-      timestamp: "2026-09-21T15:10:44Z",
-      claimant: {
-        name: "David H. Miller",
-        city: "Atlanta",
-        state: "GA",
-        phone: "(404) 555-0138",
-        email: "d.miller.premises@gmail.com"
-      },
-      incidentDetails: {
-        "Accident Date": "September 8, 2026",
-        "Location": "Supermarket chain store in Fulton County, GA",
-        "Hazard": "Substantial leaking refrigeration unit without warning cone; claimant slipped backwards",
-        "Injury": "Fractured radial head (wrist) and L4/L5 lumbar strain",
-        "Incident Report": "Manager completed formal store incident report; copy retained",
-        "Medical Care": "Piedmont Hospital Emergency Department; cast applied and orthopedic consult",
-        "Representation": "Unrepresented (Confirmed)"
-      },
-      compliance: {
-        jornayaLeadId: "2E918A4C-BF03-4E60-44B1-9971D1244C3A",
-        trustedFormCertUrl: "https://cert.trustedform.com/101aa7d23a4a88bc3e1201aa",
-        consentText: "Express 1:1 consent given under FCC guidelines to connect with qualified premises liability attorney.",
-        optInTimestamp: "2026-09-21 15:10:39 UTC",
-        ipAddress: "98.118.42.11"
-      }
-    },
     deliveryChannels: ["Lead Docket", "Filevine", "Clio", "Litify", "Live Call Bridge"],
     targetAudience: "Plaintiff personal injury law firms handling premises liability, slip & falls, dog bites, and general tort claims.",
     faqList: [
@@ -576,32 +418,6 @@ export const VERTICAL_DETAILS: VerticalDetail[] = [
       "Summary of Impairments, Surgeries & Hospitalizations",
       "Claimant Identification & Power of Attorney Status (if filing for deceased relative)"
     ],
-    samplePayload: {
-      leadId: "BJ-MT-40918",
-      timestamp: "2026-09-21T14:15:30Z",
-      claimant: {
-        name: "Carolyn S. Bennett",
-        city: "Charlotte",
-        state: "NC",
-        phone: "(704) 555-0177",
-        email: "c.bennett.litigation@gmail.com"
-      },
-      incidentDetails: {
-        "Target Docket": "Defective Medical Implant / Pharmaceutical",
-        "Usage Period": "Prescribed and taken daily from 2021 through 2025",
-        "Confirmed Diagnosis": "Diagnosed with acute ischemic organ damage and gastroparesis in March 2026",
-        "Hospitalization": "Admitted to Atrium Health Carolinas Medical Center for 9 days; ongoing gastroenterology care",
-        "Medical Records": "Claimant is prepared to execute HIPAA authorization for medical record retrieval",
-        "Representation": "Unrepresented (Looking to join national litigation)"
-      },
-      compliance: {
-        jornayaLeadId: "7740410E-AA89-9C1F82B3-22E409511F1D",
-        trustedFormCertUrl: "https://cert.trustedform.com/3101aa7d23a101b54a4a88bc",
-        consentText: "Prior express written consent granted under FCC and TCPA guidelines for mass tort referral.",
-        optInTimestamp: "2026-09-21 14:15:25 UTC",
-        ipAddress: "65.110.12.9"
-      }
-    },
     deliveryChannels: ["API Webhook", "Lead Docket", "Salesforce Litify", "Encrypted Batch Export"],
     targetAudience: "National litigation firms, steering committee members, and trial practices building substantial mass tort dockets.",
     faqList: [
@@ -658,32 +474,6 @@ export const VERTICAL_DETAILS: VerticalDetail[] = [
       "SSA Application Stage (Not yet applied, Initial Denial, Request for Hearing, Appeals Council)",
       "Whether Receiving Workers' Compensation or Other Benefits"
     ],
-    samplePayload: {
-      leadId: "BJ-SSD-31089",
-      timestamp: "2026-09-21T13:40:12Z",
-      claimant: {
-        name: "Robert M. Taylor",
-        city: "Indianapolis",
-        state: "IN",
-        phone: "(317) 555-0153",
-        email: "r.taylor.ssdi@gmail.com"
-      },
-      incidentDetails: {
-        "Age": "54 years old",
-        "Disabling Conditions": "Severe degenerative disc disease, peripheral neuropathy, and congestive heart failure",
-        "Date Last Worked": "November 2025 (Unable to perform sedentary or light work)",
-        "Application Stage": "Denied at Initial Stage 30 days ago; needs to file Request for Reconsideration within 60-day window",
-        "Treating Doctor": "Dr. Angela Cooper at IU Health (Regular visits every 6 weeks)",
-        "Representation": "Unrepresented (Confirmed looking for legal advocate)"
-      },
-      compliance: {
-        jornayaLeadId: "AA899C1F-82B3-7740-410E-22E409511F1D",
-        trustedFormCertUrl: "https://cert.trustedform.com/7d23a101b54a4a88bc3101aa",
-        consentText: "Prior express written consent granted under TCPA guidelines to be contacted by licensed Social Security Disability law firm.",
-        optInTimestamp: "2026-09-21 13:40:07 UTC",
-        ipAddress: "166.137.88.24"
-      }
-    },
     deliveryChannels: ["CRM Direct Webhook", "Email Intake Alert", "Warm Phone Bridge"],
     targetAudience: "Social security disability attorneys and national legal advocacy organizations.",
     faqList: [
@@ -740,33 +530,6 @@ export const VERTICAL_DETAILS: VerticalDetail[] = [
       "Corrective Surgeries or Additional Hospitalizations",
       "Status of Medical Records"
     ],
-    samplePayload: {
-      leadId: "BJ-MED-92011",
-      timestamp: "2026-09-21T09:44:22Z",
-      claimant: {
-        name: "Theresa M. Campbell",
-        city: "Pittsburgh",
-        state: "PA",
-        phone: "(412) 555-0198",
-        email: "t.campbell.medmal@gmail.com"
-      },
-      incidentDetails: {
-        "Facility": "Major University Hospital System",
-        "Procedure": "Laparoscopic gallbladder resection (cholecystectomy)",
-        "Surgical Error": "Undetected common bile duct transection causing severe sepsis and peritonitis",
-        "Subsequent Care": "Required emergency surgical repair (Roux-en-Y hepaticojejunostomy) and 3 weeks ICU stay",
-        "Long-term Harm": "Permanent biliary stricture requiring ongoing stent revisions and permanent disability",
-        "Records": "Discharge summary and operative reports retrieved",
-        "Representation": "Unrepresented (Seeking experienced trial counsel)"
-      },
-      compliance: {
-        jornayaLeadId: "AA899C1F-22E40951-82B3-7740-410E1F1D",
-        trustedFormCertUrl: "https://cert.trustedform.com/88bc3101aa7d23a101b54a4a",
-        consentText: "Prior express written consent granted under TCPA guidelines to be contacted by licensed medical malpractice trial attorney.",
-        optInTimestamp: "2026-09-21 09:44:17 UTC",
-        ipAddress: "71.178.22.95"
-      }
-    },
     deliveryChannels: ["Direct Encrypted CRM Webhook", "Litify Case Ingestion", "Secure Legal Portal"],
     targetAudience: "Established medical malpractice and catastrophic injury trial firms.",
     faqList: [
