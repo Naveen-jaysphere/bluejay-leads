@@ -1,22 +1,22 @@
 import React from 'react';
-import { Route, CheckCircle, Scale } from 'lucide-react';
+import { Route, Scale } from 'lucide-react';
 
 export const ProcessSection: React.FC = () => {
   const steps = [
     {
       step: '01',
-      title: 'Meta, YouTube & Google Advertising',
-      desc: 'We run targeted ads across Meta, YouTube, and Google targeting individuals actively seeking representation in your state and practice area.'
+      title: 'Targeted Acquisition',
+      desc: 'We reach people actively looking for an attorney in your state and practice area.'
     },
     {
       step: '02',
-      title: 'Multi-Point Intake Underwriting',
-      desc: 'Claimants complete an extensive screening covering incident date (SOL), county jurisdiction, injury severity/damages, and affirmative confirmation of unrepresented status.'
+      title: 'Case Screening',
+      desc: "Every claimant is screened for incident date, statute of limitations, jurisdiction, injuries, and confirms they don't already have an attorney."
     },
     {
       step: '03',
-      title: 'Real-Time CRM Delivery or Warm Call Bridge',
-      desc: 'Qualified records are instantaneously pushed to your firm’s CRM (Lead Docket, Filevine, Clio) via API or transferred live on a three-way phone bridge ready for retainer execution.'
+      title: 'Delivery',
+      desc: 'Qualified leads go straight into your CRM, or come to you as a live transfer.'
     }
   ];
 
@@ -58,11 +58,7 @@ export const ProcessSection: React.FC = () => {
                 </p>
               </div>
 
-              <div className="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500 font-mono">
-                <span className="flex items-center gap-1.5 text-[#0052FF] font-semibold">
-                  <CheckCircle className="w-3.5 h-3.5" />
-                  Audit-Ready Verification
-                </span>
+              <div className="mt-8 pt-4 border-t border-slate-100 flex items-center justify-end text-[11px] text-slate-500 font-mono">
                 <span className="text-slate-400">Step {step.step} of 03</span>
               </div>
             </div>
