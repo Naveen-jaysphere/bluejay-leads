@@ -5,11 +5,8 @@ import {
   CheckCircle2, 
   ShieldCheck, 
   ArrowRight, 
-  Lock, 
   ChevronRight, 
   Clock, 
-  Copy, 
-  Check, 
   Send,
   HelpCircle,
   AlertCircle
@@ -28,8 +25,6 @@ export const VerticalDetailPage: React.FC<VerticalDetailPageProps> = ({
   onNavigateHome,
   onNavigateToAllVerticals
 }) => {
-  const [payloadView, setPayloadView] = useState<'formatted' | 'json'>('formatted');
-  const [copiedJson, setCopiedJson] = useState(false);
 
   // Inquiry form state
   const [formData, setFormData] = useState({
@@ -44,12 +39,6 @@ export const VerticalDetailPage: React.FC<VerticalDetailPageProps> = ({
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);
-
-  const handleCopyJson = () => {
-    navigator.clipboard.writeText(JSON.stringify(vertical.samplePayload, null, 2));
-    setCopiedJson(true);
-    setTimeout(() => setCopiedJson(false), 2000);
-  };
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -133,152 +122,8 @@ export const VerticalDetailPage: React.FC<VerticalDetailPageProps> = ({
                 <span>Contact Us</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
               </a>
-
-              <a
-                href="#sample-payload"
-                onClick={(e) => {
-                  e.preventDefault();
-                  document.getElementById('sample-payload')?.scrollIntoView({ behavior: 'smooth' });
-                }}
-                className="bg-white hover:bg-slate-50 text-slate-700 hover:text-[#0A1938] border border-slate-200 text-sm font-semibold px-5 py-3 rounded-xl transition-all cursor-pointer"
-              >
-                View Sample Lead
-              </a>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* Interactive Sample Lead Payload Section */}
-      <section id="sample-payload" className="py-16 bg-[#080E1C] text-slate-100 border-y border-blue-950/70">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
-            <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-blue-500/10 border border-blue-400/20 text-blue-400 text-xs font-mono font-semibold mb-2">
-                <span>Sample Live Payload: {vertical.shortTitle}</span>
-              </div>
-              <h2 className="text-2xl sm:text-3xl font-black text-white">
-                Inspect a Live {vertical.shortTitle} Intake Delivery
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-400 mt-1">
-                Every inquiry is transmitted with complete incident facts, verified contact details, and audit-ready consent telemetry.
-              </p>
-            </div>
-
-            {/* View Mode Switcher */}
-            <div className="flex items-center gap-2 bg-slate-900 p-1 rounded-xl border border-slate-800">
-              <button
-                onClick={() => setPayloadView('formatted')}
-                className={`text-xs px-3 py-1.5 rounded-lg font-semibold transition-colors cursor-pointer ${
-                  payloadView === 'formatted' 
-                    ? 'bg-[#0052FF] text-white shadow-xs' 
-                    : 'text-slate-400 hover:text-white'
-                }`}
-              >
-                Intake Card View
-              </button>
-              <button
-                onClick={() => setPayloadView('json')}
-                className={`text-xs px-3 py-1.5 rounded-lg font-mono transition-colors cursor-pointer ${
-                  payloadView === 'json' 
-                    ? 'bg-[#0052FF] text-white shadow-xs' 
-                    : 'text-slate-400 hover:text-white'
-                }`}
-              >
-                Raw JSON Webhook
-              </button>
-            </div>
-          </div>
-
-          {payloadView === 'formatted' ? (
-            <div className="bg-[#0D1527] border border-blue-900/50 rounded-2xl p-6 sm:p-8 space-y-6">
-              {/* Header with Lead ID and Timestamp */}
-              <div className="flex flex-wrap items-center justify-between gap-3 pb-5 border-b border-slate-800 text-xs font-mono">
-                <div className="flex items-center gap-2">
-                  <span className="px-2.5 py-1 rounded-md bg-emerald-500/20 text-emerald-300 font-bold border border-emerald-500/30">
-                    STATUS: SCREENED & QUALIFIED
-                  </span>
-                  <span className="text-slate-400">ID: {vertical.samplePayload.leadId}</span>
-                </div>
-                <div className="flex items-center gap-1.5 text-slate-400">
-                  <Clock className="w-3.5 h-3.5 text-blue-400" />
-                  <span>Delivered in 28 seconds ({vertical.samplePayload.timestamp})</span>
-                </div>
-              </div>
-
-              {/* Claimant Contact Details */}
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-slate-900/60 p-4 rounded-xl border border-slate-800 text-xs">
-                <div>
-                  <span className="text-slate-500 block uppercase font-mono">Claimant</span>
-                  <span className="text-white font-bold text-sm">{vertical.samplePayload.claimant.name}</span>
-                </div>
-                <div>
-                  <span className="text-slate-500 block uppercase font-mono">Jurisdiction</span>
-                  <span className="text-white font-semibold">
-                    {vertical.samplePayload.claimant.city}, {vertical.samplePayload.claimant.state}
-                  </span>
-                </div>
-                <div>
-                  <span className="text-slate-500 block uppercase font-mono">Verified Mobile / Email</span>
-                  <span className="text-blue-400 font-mono">
-                    {vertical.samplePayload.claimant.phone} • {vertical.samplePayload.claimant.email}
-                  </span>
-                </div>
-              </div>
-
-              {/* Incident Facts Grid */}
-              <div>
-                <h4 className="text-xs font-bold text-slate-400 uppercase tracking-wider font-mono mb-3">
-                  Verified Case Details & Incident Facts
-                </h4>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-                  {Object.entries(vertical.samplePayload.incidentDetails).map(([key, val]) => (
-                    <div key={key} className="bg-slate-900/80 p-3.5 rounded-xl border border-slate-800">
-                      <span className="text-slate-400 font-mono block text-[11px] mb-1">{key}:</span>
-                      <span className="text-slate-100 font-medium">{val}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Compliance Record */}
-              <div className="p-4 rounded-xl bg-blue-950/40 border border-blue-800/40 text-xs">
-                <div className="flex items-center justify-between mb-2">
-                  <span className="font-mono text-blue-300 font-bold flex items-center gap-1.5">
-                    <ShieldCheck className="w-4 h-4 text-blue-400" />
-                    Regulatory Compliance & TCPA Certificate
-                  </span>
-                  <span className="text-[10px] font-mono text-slate-400">
-                    IP: {vertical.samplePayload.compliance.ipAddress}
-                  </span>
-                </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] font-mono text-slate-300">
-                  <div>
-                    <span className="text-slate-500">Jornaya LeadID:</span> {vertical.samplePayload.compliance.jornayaLeadId}
-                  </div>
-                  <div>
-                    <span className="text-slate-500">TrustedForm Cert:</span> {vertical.samplePayload.compliance.trustedFormCertUrl}
-                  </div>
-                </div>
-                <p className="text-[11px] text-slate-400 mt-2 italic">
-                  "{vertical.samplePayload.compliance.consentText}"
-                </p>
-              </div>
-            </div>
-          ) : (
-            <div className="relative bg-[#050A14] border border-blue-900/60 rounded-2xl p-6 font-mono text-xs text-blue-300">
-              <button
-                onClick={handleCopyJson}
-                className="absolute top-4 right-4 bg-slate-800 hover:bg-slate-700 text-white text-xs px-3 py-1.5 rounded-lg flex items-center gap-1.5 transition-colors cursor-pointer"
-              >
-                {copiedJson ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
-                <span>{copiedJson ? 'Copied' : 'Copy JSON'}</span>
-              </button>
-              <pre className="overflow-x-auto p-2 text-slate-300 leading-relaxed">
-                {JSON.stringify(vertical.samplePayload, null, 2)}
-              </pre>
-            </div>
-          )}
         </div>
       </section>
 
