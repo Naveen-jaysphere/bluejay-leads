@@ -1,7 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import { LEGAL_VERTICALS } from '../data/legalVerticals';
 import { VERTICAL_DETAILS, getVerticalBySlug } from '../data/verticalDetails';
-import { ArrowRight, Search, Check, Scale, Filter, ShieldCheck, Briefcase, Users, Wrench, Car } from 'lucide-react';
+import { ArrowRight, Search, Check, Scale, Filter, ShieldCheck } from 'lucide-react';
 
 interface VerticalsPageProps {
   onSelectVertical: (verticalName: string) => void;
@@ -57,9 +57,6 @@ export const VerticalsPage: React.FC<VerticalsPageProps> = ({ onSelectVertical, 
     if (lower.includes("slip") || lower.includes("premises") || lower.includes("personal injury")) return 'personal-injury-leads';
     if (lower.includes("mass tort") || lower.includes("defective drug")) return 'mass-tort-leads';
     if (lower.includes("ssdi") || lower.includes("disability")) return 'ssdi-disability-leads';
-    if (lower.includes("divorce") || lower.includes("custody") || lower.includes("family")) return 'family-law-leads';
-    if (lower.includes("criminal") || lower.includes("dui")) return 'criminal-defense-leads';
-    if (lower.includes("bankruptcy") || lower.includes("debt")) return 'bankruptcy-leads';
     if (lower.includes("malpractice")) return 'medical-malpractice-leads';
     return null;
   };
@@ -78,29 +75,21 @@ export const VerticalsPage: React.FC<VerticalsPageProps> = ({ onSelectVertical, 
       slug: 'workers-comp-leads',
       title: "Workers' Compensation Leads",
       desc: "Injuries in scope of employment, employer reported, active medical treatment.",
-      badge: "Popular",
-      icon: Briefcase
     },
     {
       slug: 'employment-law-leads',
       title: "Employment Law Leads",
       desc: "Wrongful termination, retaliation, discrimination & wage/hour claims.",
-      badge: "High Retainer",
-      icon: Users
     },
     {
       slug: 'lemon-law-leads',
       title: "Lemon Law Leads",
       desc: "Persistent vehicle defects, warranty breaches & statutory buyback claims.",
-      badge: "Prescreened",
-      icon: Wrench
     },
     {
       slug: 'mva-leads',
       title: "MVA & Auto Accident Leads",
       desc: "Clear adverse fault, recent crash date, verified medical treatment.",
-      badge: "Highest Volume",
-      icon: Car
     }
   ];
 
@@ -181,13 +170,12 @@ export const VerticalsPage: React.FC<VerticalsPageProps> = ({ onSelectVertical, 
             Dedicated Practice Area Pages
           </span>
           <h2 className="text-xl font-black text-[#0A1938]">
-            Popular Law Firm Verticals
+            Main Verticals
           </h2>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {featuredVerticalCards.map((card) => {
-            const Icon = card.icon;
             return (
               <div
                 key={card.slug}
@@ -195,14 +183,6 @@ export const VerticalsPage: React.FC<VerticalsPageProps> = ({ onSelectVertical, 
                 className="bg-white rounded-2xl p-5 border border-blue-100 shadow-2xs hover:border-[#0052FF] hover:shadow-md transition-all cursor-pointer group flex flex-col justify-between"
               >
                 <div>
-                  <div className="flex items-center justify-between mb-3">
-                    <div className="w-8 h-8 rounded-xl bg-blue-50 text-[#0052FF] group-hover:bg-[#0052FF] group-hover:text-white transition-colors flex items-center justify-center">
-                      <Icon className="w-4 h-4" />
-                    </div>
-                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-blue-50 text-[#0052FF] border border-blue-100">
-                      {card.badge}
-                    </span>
-                  </div>
                   <h3 className="text-base font-bold text-[#0A1938] group-hover:text-[#0052FF] transition-colors">
                     {card.title}
                   </h3>
