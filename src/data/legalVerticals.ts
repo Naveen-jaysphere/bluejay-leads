@@ -32,80 +32,11 @@ export const LEGAL_VERTICALS: LegalVerticalCategory[] = [
     ]
   },
   {
-    id: "criminal-dui-traffic",
-    category: "Criminal / DUI / Traffic",
-    items: [
-      "Criminal Defense",
-      "DUI",
-      "Criminal Appeals",
-      "Criminal Expungement",
-      "Probation Violation",
-      "Suspended License",
-      "Traffic Law",
-      "Police Brutality / Victim of a Crime"
-    ]
-  },
-  {
-    id: "family-law",
-    category: "Family Law",
-    items: [
-      "Divorce",
-      "Family Law",
-      "Child Custody",
-      "Child Support",
-      "Adoption"
-    ]
-  },
-  {
-    id: "bankruptcy-consumer-debt",
-    category: "Bankruptcy / Consumer Debt",
-    items: [
-      "Bankruptcy",
-      "Debt Relief / Consolidation",
-      "Debt Collector Harassment",
-      "Collections & Debt",
-      "Foreclosure Defense",
-      "Consumer Law",
-      "Debt Relief Program Victim",
-      "ID Theft"
-    ]
-  },
-  {
     id: "disability-benefits",
     category: "Disability / Benefits",
     items: [
       "SSDI / Social Security Disability",
       "Workers’ Compensation"
-    ]
-  },
-  {
-    id: "estate-planning-probate",
-    category: "Estate Planning / Probate",
-    items: [
-      "Estate Planning",
-      "Wills & Trusts",
-      "Probate & Estates",
-      "Power of Attorney"
-    ]
-  },
-  {
-    id: "real-estate-landlord-tenant",
-    category: "Real Estate / Landlord-Tenant",
-    items: [
-      "Eviction / Landlord-Tenant",
-      "Non-Eviction Landlord-Tenant",
-      "Property Disputes",
-      "Real Estate Disputes",
-      "Real Estate Transactions"
-    ]
-  },
-  {
-    id: "business-intellectual-property",
-    category: "Business / Intellectual Property",
-    items: [
-      "Business Law",
-      "Copyrights & Trademarks",
-      "Patent Law"
     ]
   },
   {
