@@ -3,7 +3,6 @@ import { Hero } from '../components/Hero';
 import { WhyWorkWithUs } from '../components/WhyWorkWithUs';
 import { FounderSection } from '../components/FounderSection';
 import { ProcessSection } from '../components/ProcessSection';
-import { SampleLeadsSection } from '../components/SampleLeadsSection';
 import { IntakeOperationsSection } from '../components/IntakeOperationsSection';
 import { FaqSection } from '../components/FaqSection';
 import { ArrowRight, Zap, Check } from 'lucide-react';
@@ -30,12 +29,6 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigateToContact, onNavig
 
       {/* Operational 4-Step Intake Process */}
       <ProcessSection />
-
-      {/* Sample Leads & Intake Dashboard Preview */}
-      <SampleLeadsSection 
-        onNavigateToVerticals={onNavigateToVerticals}
-        onNavigateToContact={() => onNavigateToContact()} 
-      />
 
       {/* Disposition Reporting, Refund & Replacement Policy, Compliance, and Next Step Pilot */}
       <IntakeOperationsSection onStartPilot={() => onNavigateToContact('pilot')} />
