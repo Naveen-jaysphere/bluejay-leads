@@ -34,11 +34,11 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onContactClick }) => {
           </div>
 
           <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-[#0A1938] max-w-4xl mx-auto leading-tight">
-            The Performance-Based Legal Acquisition Model Law Firms Deserve.
+            You Only Pay for Cases That Fit What You Want.
           </h1>
 
           <p className="text-base sm:text-xl text-slate-600 max-w-2xl mx-auto mt-6 leading-relaxed">
-            Eliminating wasted legal ad spend, vague agency retainers, and recycled shared leads with an audit-ready, pay-per-qualified-opportunity standard.
+            No monthly agency fees, no wasted ad money, and no leads that got sold to five other firms. You only pay for real people who match what you take on.
           </p>
         </div>
       </section>
@@ -48,34 +48,34 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onContactClick }) => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <span className="text-xs font-bold text-[#0052FF] tracking-wider uppercase">Our Thesis</span>
+              <span className="text-xs font-bold text-[#0052FF] tracking-wider uppercase">Why We're Different</span>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0A1938] tracking-tight mt-2 mb-6">
-                Why Traditional Legal Marketing Retainers Fail Managing Partners
+                Why Paying a Marketing Agency Every Month Doesn't Work
               </h2>
               <div className="space-y-4 text-slate-600 leading-relaxed text-sm sm:text-base">
                 <p>
-                  Most firms pay agencies $5,000–$25,000+ a month in retainers and still carry all the ad-spend risk, often for unscreened callers.
+                  Most firms pay an agency $5,000–$25,000+ a month and still lose money when the ads don't work. A lot of the calls they get aren't even real cases.
                 </p>
                 <p>
-                  We flip that. We pay for all the advertising and screen every claimant. You only pay for unrepresented claimants who meet your criteria.
+                  We do it the other way around. We pay for all the ads and talk to every person before they reach you. You only pay for people who don't have a lawyer yet and who fit what you're looking for.
                 </p>
                 <p>
-                  We only make money when we deliver cases you can sign, so we're built for long-term partnerships, not monthly retainers.
+                  We only get paid when we send you cases you can sign, so we want to work with you for the long haul.
                 </p>
               </div>
 
               <div className="mt-8 grid grid-cols-3 gap-3 sm:gap-4">
                 <div className="p-4 bg-blue-50 border border-blue-100 rounded-xl">
                   <div className="text-2xl font-black text-[#0052FF]">$0</div>
-                  <div className="text-xs text-slate-600 font-semibold mt-0.5">Agency Retainers</div>
+                  <div className="text-xs text-slate-600 font-semibold mt-0.5">Monthly Agency Fees</div>
                 </div>
                 <div className="p-4 bg-blue-50 border border-blue-100 rounded-xl">
                   <div className="text-2xl font-black text-[#0052FF]">1:1</div>
-                  <div className="text-xs text-slate-600 font-semibold mt-0.5">Exclusive Inquiries</div>
+                  <div className="text-xs text-slate-600 font-semibold mt-0.5">Leads Only You Get</div>
                 </div>
                 <div className="p-4 bg-blue-50 border border-blue-100 rounded-xl">
                   <div className="text-2xl font-black text-[#0052FF]">100%</div>
-                  <div className="text-xs text-slate-600 font-semibold mt-0.5">Bar & TCPA Compliant</div>
+                  <div className="text-xs text-slate-600 font-semibold mt-0.5">Follows All Ad & Call Rules</div>
                 </div>
               </div>
             </div>
@@ -109,16 +109,16 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onContactClick }) => {
                     <span>Naveen@bluejayleads.io</span>
                   </a>
                   <p className="text-xs text-slate-700 mt-2 font-medium">
-                    "Every lead vendor promises hundreds of cheap form fills. What really matters is your actual cost per case."
+                    "Lots of lead companies promise hundreds of cheap leads. What actually matters is how much you end up paying for each signed case."
                   </p>
                 </div>
               </div>
               <div className="space-y-2.5 text-slate-600 text-xs sm:text-[13px] leading-relaxed font-normal">
                 <p>
-                  "At Blue Jay Leads, we care about your cost per case, which is why we measure our performance by what it actually costs your firm to put a signed case on your docket, not vanity metrics or raw lead volume."
+                  "At Blue Jay Leads, we judge ourselves by one number: what it costs you to sign a case. Not clicks, and not how many leads we send."
                 </p>
                 <p>
-                  "We work closely with your intake team to track which inquiries actually turn into signed cases. When an ad campaign generates signed retainers, we invest more budget behind it. When one falls short, we turn it off immediately. By tying our advertising directly to your firm's real results, we ensure you consistently receive high quality leads at scale."
+                  "We work with your intake team to see which leads actually turn into signed cases. When an ad brings in signed clients, we put more money behind it. When it doesn't, we shut it off right away. Because our ads follow your real results, you keep getting good leads, and more of them over time."
                 </p>
               </div>
             </div>
@@ -130,9 +130,9 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onContactClick }) => {
       <section className="py-20 border-b border-blue-100 bg-[#F8FAFD]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <span className="text-xs font-bold text-[#0052FF] tracking-wider uppercase">Our Commitments</span>
+            <span className="text-xs font-bold text-[#0052FF] tracking-wider uppercase">Our Promises</span>
             <h2 className="text-3xl sm:text-4xl font-black text-[#0A1938] tracking-tight mt-2">
-              The Four Guarantees Behind Every Legal Opportunity
+              4 Promises We Make on Every Lead
             </h2>
           </div>
 
@@ -141,9 +141,9 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onContactClick }) => {
               <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0052FF] mb-4">
                 <Target className="w-5 h-5" />
               </div>
-              <h3 className="font-bold text-[#0A1938] text-base mb-2">Zero Recycled Data</h3>
+              <h3 className="font-bold text-[#0A1938] text-base mb-2">Always Fresh</h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Every claimant inquiry is generated fresh in real time. We never buy lead lists from bulk data brokers or recirculate stale inquiries.
+                Every lead is a real person who just reached out. We never buy lists or resell old leads.
               </p>
             </div>
 
@@ -151,9 +151,9 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onContactClick }) => {
               <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0052FF] mb-4">
                 <ShieldCheck className="w-5 h-5" />
               </div>
-              <h3 className="font-bold text-[#0A1938] text-base mb-2">100% Exclusivity</h3>
+              <h3 className="font-bold text-[#0A1938] text-base mb-2">Yours Only</h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                When a claimant submits their inquiry, they are routed exclusively to one law firm. You never race against 4 other firms for the same caller.
+                Each lead goes to one firm, and only one. You won't be racing four other firms to call the same person back.
               </p>
             </div>
 
@@ -161,9 +161,9 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onContactClick }) => {
               <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0052FF] mb-4">
                 <BarChart3 className="w-5 h-5" />
               </div>
-              <h3 className="font-bold text-[#0A1938] text-base mb-2">Pre-Agreed Case Criteria</h3>
+              <h3 className="font-bold text-[#0A1938] text-base mb-2">Clear Rules Up Front</h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Clear qualification criteria are documented before launch. Inquiries failing parameters are credited back with zero friction.
+                Before we start, we agree in writing on what counts as a good lead. If one doesn't fit, you get a credit with no back-and-forth.
               </p>
             </div>
 
@@ -171,9 +171,9 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onContactClick }) => {
               <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-[#0052FF] mb-4">
                 <Database className="w-5 h-5" />
               </div>
-              <h3 className="font-bold text-[#0A1938] text-base mb-2">Legal CRM Synchronization</h3>
+              <h3 className="font-bold text-[#0A1938] text-base mb-2">Sent Straight to Your System</h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Instant delivery via webhook into Lead Docket, Filevine, Clio Grow, Litify, or custom endpoints so your intake desk acts immediately.
+                Leads land right away in the software you already use, like Lead Docket, Filevine, Clio Grow or Litify, so your team can call back fast.
               </p>
             </div>
           </div>
@@ -184,10 +184,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onContactClick }) => {
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-[#0A1938] mb-3">
-            Ready to discuss your firm's claimant intake needs?
+            Want more cases like these?
           </h2>
           <p className="text-slate-600 text-sm sm:text-base mb-6 max-w-xl mx-auto">
-            Discuss your target practice areas, state bar jurisdictions, and caseload goals with our team, or email us directly at <a href="mailto:Naveen@bluejayleads.io" className="text-[#0052FF] font-semibold hover:underline">Naveen@bluejayleads.io</a>.
+            Tell us what kinds of cases you take, which states you're in, and how many cases you want each month. Or email us at <a href="mailto:Naveen@bluejayleads.io" className="text-[#0052FF] font-semibold hover:underline">Naveen@bluejayleads.io</a>.
           </p>
           <button
             onClick={onContactClick}
